@@ -45,7 +45,7 @@ I am open to internships, entry-level roles, freelance opportunities, and collab
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nileshsingh98" height="30" width="40" />
   </a>
   <a href="https://nilesh98.vercel.app/" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/website.svg" alt="portfolio" height="30" width="40" />
+    <img align="center" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" height="30" />
   </a>
 </p>
 
@@ -82,6 +82,20 @@ I am open to internships, entry-level roles, freelance opportunities, and collab
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+<img src="https://github.com/user-attachments/assets/069dff95-6d5d-4813-9c21-1493108c3e14">
+
+## 🌟 Open Source Contributions
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Open_Source-Contributor-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Open Source Contributor" />
+  <img src="https://img.shields.io/badge/Pull_Shark-x2-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark x2" />
+</p>
+
+- **[better-auth/better-auth](https://github.com/better-auth/better-auth/pull/12865)** — Fixed passkey WebAuthn user name resolution (`merged`)
+- **[amannn/next-intl](https://github.com/amannn/next-intl/pull/2496)** — Added string `query` support in `useRouter`, `redirect`, and `getPathname` (`merged`)
+- **[chakra-ui/zag](https://github.com/chakra-ui/zag/pull/3676)** — Fixed `aria-labelledby` label referencing in Checkbox & Switch (`merged`)
+- **[pawannyadav05/academic-risk-radar](https://github.com/pawannyadav05/academic-risk-radar/pulls?q=is%3Apr+author%3Anilesh0002+is%3Amerged)** — Multiple merged feature PRs (data ingestion, CSV validation, student risk dashboard)
 
 <img src="https://github.com/user-attachments/assets/069dff95-6d5d-4813-9c21-1493108c3e14">
 
